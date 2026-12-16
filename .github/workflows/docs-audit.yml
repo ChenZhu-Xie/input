@@ -59,7 +59,7 @@ jobs:
           const original = JSON.parse(readFileSync('src/simulation.json', 'utf8'));
           const published = /^(sipin|sanpin|jiandao|yipin|qingyun|landao|lanpin|liandao|hedao|hepin|huandao):/;
           const index = new Map([...扫描全部()].map(([path, keys]) => [path, new Set([...keys].filter(key => published.test(key)))]));
-          const failures = 同步(index, true);
+          const failures = 同步(index, false);
           if (failures.length) throw new Error(JSON.stringify(failures));
           const current = JSON.parse(readFileSync('src/simulation.json', 'utf8'));
           writeFileSync('src/simulation.json', JSON.stringify({...original, ...current}, null, 2) + '\n');

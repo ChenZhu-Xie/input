@@ -17,8 +17,8 @@ const 输入符号 = "sanpin:ia";
 const 输入脚本一 = "sanpin:o123";
 const 输入脚本二 = "sanpin:o1234*5678";
 
-const 输入辅助码一 = "sanpin:yfviv{Down}{Down}{Down}";
-const 输入辅助码三 = "sanpin:xzvii";
+const 输入辅助码一 = "sanpin:ytvvi";
+const 输入辅助码三 = "sanpin:xzvvv";
 const 输入辅助码四 = "sanpin:xzv1e";
 </script>
 
@@ -55,6 +55,8 @@ const 输入辅助码四 = "sanpin:xzv1e";
 ## 辅助码
 
 ### 笔画辅助码
+
+单字笔画辅助码的横竖撇点折为 `viuoa`；`u` 引导的笔画反查使用 `ivuao`。
 
 <!--@include: ../components/advanced.md#auxiliary-bihua -->
 

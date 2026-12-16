@@ -18,7 +18,7 @@ const 方案变量: Record<string, Record<string, string>> = {
   snow3: {
     方案: "sanpin",
     名称: "冰雪三拼",
-    横: "i",
+    横: "v",
     笔画键序: "ivuao",
     方案词典: "snow_sanpin_classic_sb1",
   },

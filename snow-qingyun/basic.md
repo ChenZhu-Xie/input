@@ -10,8 +10,6 @@ const 输入缓冲造词一 = "qingyun:{Control+b}bxe? srfa{Down}";
 const 输入缓冲造词二 = "qingyun:{Control+b}bxe? srfa2";
 const 输入缓冲造词三 = "qingyun:{Control+b}bxe? srfa2 bxsrF";
 
-const 输入英数一 = "qingyun:{Control+b}wu2g.2lg lwo  wgtx";
-const 输入英数二 = "qingyun:{Control+b}fjggfnlkma2ppjg  dlmm";
 
 const 输入固定 = "qingyun:bma{Control+slash}";
 const 输入取消固定一 = "qingyun:fhe";
@@ -38,10 +36,10 @@ const 输入后移二 = "qingyun:fmje{Control+bracketright}";
 
 | 操作 | 按键 |
 | --- | --- |
-| 确认首选 | 空格 |
+| 确认当前高亮项 | 空格 |
 | 选择第 2～6 项 | `2`、`3`、`8`、`9`、`0` |
-| 下一页、上一页 | `Tab`、翻页后的 `Shift+Tab` |
-| 第一页切换字词／单字 | `Shift+Tab`，上屏后恢复默认 |
+| 下一页、上一页 | `Tab` 或 `Ctrl+,`、`Ctrl+M` 或 `PageUp` |
+| 有候选时切换字词／单字 | `Shift+Tab`，上屏后恢复默认 |
 | 定位第 1～4 个音节末尾 | `1`、`4`、`5`、`6` |
 | 回到最后一个音节末尾 | `7` |
 | 删除编码、取消当前输入 | `BackSpace`、`Escape` |

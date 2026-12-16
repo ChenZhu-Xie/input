@@ -13,8 +13,6 @@ const 输入缓冲造词一 = "sanpin:{Control+b}bgxherf";
 const 输入缓冲造词二 = "sanpin:{Control+b}bgxherf ";
 const 输入缓冲造词三 = "sanpin:{Control+b}bgxherf  bxerF";
 
-const 输入英数一 = "sanpin:{Control+b}wju2gcotyxb  wgtx";
-const 输入英数二 = "sanpin:{Control+b}dlilsixwomr  dlxm";
 
 const 输入固定 = "sanpin:bmms{Control+slash}";
 const 输入取消固定一 = "sanpin:ybck{Control+slash}";
@@ -57,7 +55,7 @@ const 输入后移二 = "sanpin:jmdz{Control+slash}{Down}{Control+slash}{Up}{Con
 
 五字及以上词先输入前四字小写声母，再用大写声母续写其余字，最后取倒数第二字、末字的声调。二、三、四字词辅序分别为 `12/213/23`；单字声调键依次为一二三四轻 `ivuao`。
 
-本方案的编码具有一定的顶功特性。除单音节词在 1 码和 2 码时，以及三音节词在 3 码时是不可以顶的、需要空格上屏外，其余均可以由后续编码顶上屏幕。
+单字一简、普通声韵二码、未补调的三字简拼和二简词需要空格或选词键确认。声辅单字、声辅辅简词、完整单字音节及已补辅的词码可由下一词的声母顶屏；补辅未到上限时，也可以随时用空格确认当前高亮项。
 
 ### 首选后置
 

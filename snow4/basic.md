@@ -26,8 +26,6 @@ const 输入缓冲造词一 = "sipin:{Control+b}bxouivrf";
 const 输入缓冲造词二 = "sipin:{Control+b}bxouivrf ";
 const 输入缓冲造词三 = "sipin:{Control+b}bxouivrf  bxvrF";
 
-const 输入英数一 = "sipin:ggtxio1ue21oo  ggtx";
-const 输入英数二 = "sipin:{Control+b}doi la sea mee  dlsm";
 
 const 输入固定 = "sipin:bma{Control+slash}";
 const 输入取消固定一 = "sipin:fc";

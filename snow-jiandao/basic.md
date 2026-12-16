@@ -11,10 +11,8 @@ const 输入码长三 = "jiandao:ekekioekek";
 
 const 输入缓冲造词一 = "jiandao:{Control+b}bgxherf";
 const 输入缓冲造词二 = "jiandao:{Control+b}bgxherf ";
-const 输入缓冲造词三 = "jiandao:{Control+b}bgxherf  bxero";
+const 输入缓冲造词三 = "jiandao:{Control+b}bgxherf  bxerF";
 
-const 输入英数一 = "jiandao:{Control+b}wjv2gc2tyxb  wgtx";
-const 输入英数二 = "jiandao:{Control+b}dlou lso xw2mr  dlxm";
 
 const 输入固定 = "jiandao:bmms{Control+slash}";
 const 输入取消固定一 = "jiandao:ybck{Control+slash}";
