@@ -1,0 +1,76 @@
+name: Verify current documentation examples
+on:
+  push:
+    branches: [send_prepare]
+    paths: [.github/workflows/docs-audit.yml]
+permissions:
+  contents: read
+jobs:
+  examples:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: input
+      - uses: actions/checkout@v4
+        with:
+          repository: ChenZhu-Xie/rime-snow-pinyin
+          ref: 06231d560068f9d05426b9eb8bb75751dff06909
+          submodules: true
+          path: rime-snow-pinyin
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.3.14
+      - uses: ./rime-snow-pinyin/.github/actions/setup-mira
+        with:
+          version: '1.17.0'
+      - name: Prepare the exact runtime and scheme resources
+        run: |
+          set -euo pipefail
+          sudo apt-get install --yes opencc
+          mkdir -p tools
+          revision=33e78140250125871856cdc5b42ddc6a5fcd3cd4
+          for file in rime_api_console.cc codepage.h line_editor.cc line_editor.h; do
+            curl -fsSL --retry 3 "https://raw.githubusercontent.com/rime/librime/$revision/tools/$file" -o "tools/$file"
+          done
+          curl -fsSL --retry 3 "https://raw.githubusercontent.com/rime/librime/$revision/src/rime_api.h" -o tools/rime_api.h
+          g++ -std=c++17 -Itools tools/rime_api_console.cc tools/line_editor.cc -L"$RUNNER_TEMP/snow-mira-1.17.0/lib" -Wl,-rpath,"$RUNNER_TEMP/snow-mira-1.17.0/lib" -lrime -o tools/rime_api_console
+          echo "$GITHUB_WORKSPACE/tools" >> "$GITHUB_PATH"
+          bun install --cwd rime-snow-pinyin/scripts --frozen-lockfile
+          bun rime-snow-pinyin/scripts/prepare-runtime-assets.ts
+          cp rime-snow-pinyin/spec/fixtures/default.yaml rime-snow-pinyin/default.yaml
+          cp rime-snow-pinyin/deps/rime-radical-pinyin/radical_pinyin.{schema,dict}.yaml rime-snow-pinyin/
+          mkdir -p rime-snow-pinyin/opencc
+          cp /usr/share/opencc/* rime-snow-pinyin/opencc/
+          cd rime-snow-pinyin
+          printf 'exit\n' | ../tools/rime_api_console > ../deploy.log 2>&1
+      - name: Regenerate published scheme examples and build
+        working-directory: input
+        run: |
+          set -euo pipefail
+          bun install --frozen-lockfile
+          bun run install-rime
+          bun run install-snow
+          cat > audit-examples.ts <<'TS'
+          import { readFileSync, writeFileSync } from 'node:fs';
+          import { 同步, 扫描全部 } from './src/simulator';
+          const original = JSON.parse(readFileSync('src/simulation.json', 'utf8'));
+          const published = /^(sipin|sanpin|jiandao|yipin|qingyun|landao|lanpin|liandao|hedao|hepin|huandao):/;
+          const index = new Map([...扫描全部()].map(([path, keys]) => [path, new Set([...keys].filter(key => published.test(key)))]));
+          const failures = 同步(index, true);
+          if (failures.length) throw new Error(JSON.stringify(failures));
+          const current = JSON.parse(readFileSync('src/simulation.json', 'utf8'));
+          writeFileSync('src/simulation.json', JSON.stringify({...original, ...current}, null, 2) + '\n');
+          TS
+          bun audit-examples.ts
+          rm audit-examples.ts
+          bun run build-only
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: documentation-examples
+          path: |
+            input/src/simulation.json
+            deploy.log
+            input/.vitepress/dist/**/*.html
