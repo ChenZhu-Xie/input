@@ -93,10 +93,9 @@ const 输入后移二 = "jiandao:jmdz{Control+slash}{Down}{Control+slash}{Up}{Co
 对于「一字加一字得到二字词」这种比较常见的情况提供了另一种造词方式，即选择造词。例如，想打「星猫」一词时已经按词的编码输入了 `xgmz`，发现候选中没有「星猫」这个词；此时不必清空，而是可以补充「星」的形码 `oi` 将其提到首选：
 <Window input="jiandao:xgmz"/>
 <Window input="jiandao:xgmzoi"/>
-空格确认后，再补充「猫」的形码 `ua`：
+空格确认「星」后，再补充「猫」的形码 `ua`，此时「猫」在第 2 候选：
 <Window input="jiandao:xgmzoi ua"/>
-再次空格后，「星猫」上屏，同时也造好了词「星猫」。
-<Window input="jiandao:xgmzoi ua  xgmz"/>
+按 `2` 选择「猫」，确认整段后即可完成「星猫」的造词。
 
 ### 英数混输造词
 

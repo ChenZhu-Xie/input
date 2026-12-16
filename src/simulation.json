@@ -711,39 +711,6 @@
     ],
     "selectedIndex": 0
   },
-  "jiandao:xgmzoi ua  xgmz": {
-    "commit": "星卯",
-    "buffer": "",
-    "prompt": "xg mz",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "星卯",
-        "comment": "形 O₁u₂"
-      },
-      {
-        "text": "形貌",
-        "comment": "形 V₁u₂"
-      },
-      {
-        "text": "姓毛",
-        "comment": "形 A₁u₂"
-      },
-      {
-        "text": "姓茅",
-        "comment": "形 A₁i₂"
-      },
-      {
-        "text": "性感妹子",
-        "comment": "形 V₂a₄"
-      },
-      {
-        "text": "修改名字",
-        "comment": "形 A₂o₄"
-      }
-    ],
-    "selectedIndex": 0
-  },
   "jiandao:xxrr": {
     "commit": "",
     "buffer": "",
@@ -897,97 +864,15 @@
     "candidates": [],
     "selectedIndex": -1
   },
-  "jiandao:{Control+b}bgxherf  bxero": {
+  "jiandao:{Control+b}bgxherf  bxerF": {
     "commit": "冰雪输入法",
     "buffer": "",
-    "prompt": "b x e r 形 O",
+    "prompt": "b x e r f",
     "unused": "",
     "candidates": [
       {
-        "text": "本性使然",
-        "comment": "形 U₄"
-      },
-      {
-        "text": "𰻝",
+        "text": "冰雪输入法",
         "comment": ""
-      },
-      {
-        "text": "𰻞",
-        "comment": ""
-      },
-      {
-        "text": "𱿗",
-        "comment": ""
-      },
-      {
-        "text": "𲁓",
-        "comment": ""
-      }
-    ],
-    "selectedIndex": 0
-  },
-  "jiandao:{Control+b}dlou lso xw2mr  dlxm": {
-    "commit": "哚啦A猛",
-    "buffer": "",
-    "prompt": "d l x m",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "哚啦A猛",
-        "comment": "形 O₂u₄"
-      },
-      {
-        "text": "多线",
-        "comment": "形 U₁a₂"
-      },
-      {
-        "text": "多嫌",
-        "comment": "形 U₁a₂"
-      },
-      {
-        "text": "电力项目",
-        "comment": "形 A₂i₄"
-      },
-      {
-        "text": "道路相目",
-        "comment": "形 O₂i₄"
-      },
-      {
-        "text": "丢了性命",
-        "comment": "形 A₂i₄"
-      }
-    ],
-    "selectedIndex": 0
-  },
-  "jiandao:{Control+b}wjv2gc2tyxb  wgtx": {
-    "commit": "无g通信",
-    "buffer": "",
-    "prompt": "w g t x",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "无g通信",
-        "comment": "形 I"
-      },
-      {
-        "text": "朝贡体系",
-        "comment": "形 V₂u₄"
-      },
-      {
-        "text": "传给他啊",
-        "comment": "形 A₂o₄"
-      },
-      {
-        "text": "网格体系",
-        "comment": "形 V₂u₄"
-      },
-      {
-        "text": "无感通行",
-        "comment": "形 V₂u₄"
-      },
-      {
-        "text": "五个体系",
-        "comment": "形 I₂u₄"
       }
     ],
     "selectedIndex": 0
@@ -1640,39 +1525,6 @@
     ],
     "selectedIndex": 1
   },
-  "qingyun:{Control+b}fjggfnlkma2ppjg  dlmm": {
-    "commit": "哆啦A梦",
-    "buffer": "",
-    "prompt": "d l m m",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "哆啦A梦",
-        "comment": ""
-      },
-      {
-        "text": "登录密码",
-        "comment": ""
-      },
-      {
-        "text": "𣧓",
-        "comment": "~ 歹 5 2 5 2"
-      },
-      {
-        "text": "当了妈妈",
-        "comment": ""
-      },
-      {
-        "text": "到了妈妈",
-        "comment": ""
-      },
-      {
-        "text": "大林木命",
-        "comment": ""
-      }
-    ],
-    "selectedIndex": 0
-  },
   "qingyun:{Control+b}ppjg": {
     "commit": "",
     "buffer": "",
@@ -1833,39 +1685,6 @@
       },
       {
         "text": "民族性",
-        "comment": ""
-      }
-    ],
-    "selectedIndex": 0
-  },
-  "qingyun:{Control+b}wu2g.2lg lwo  wgtx": {
-    "commit": "5问通信",
-    "buffer": "",
-    "prompt": "w g t x",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "网格体系",
-        "comment": ""
-      },
-      {
-        "text": "无感通行",
-        "comment": ""
-      },
-      {
-        "text": "五个体系",
-        "comment": ""
-      },
-      {
-        "text": "外国同学",
-        "comment": ""
-      },
-      {
-        "text": "韦格替蜥",
-        "comment": ""
-      },
-      {
-        "text": "武功天下第一",
         "comment": ""
       }
     ],
@@ -2487,27 +2306,35 @@
     ],
     "selectedIndex": 0
   },
-  "sanpin:xzvii": {
+  "sanpin:xzvvv": {
     "commit": "",
     "buffer": "",
-    "prompt": "xzV 笔 丨丨",
+    "prompt": "xzV 笔 一一",
     "unused": "",
     "candidates": [
       {
-        "text": "廒",
-        "comment": ""
+        "text": "鳌",
+        "comment": "VvIvAu~"
       },
       {
-        "text": "慠",
-        "comment": ""
+        "text": "獒",
+        "comment": "VvIvAu~"
       },
       {
-        "text": "敖",
-        "comment": ""
+        "text": "熬",
+        "comment": "VvIvAu~"
       },
       {
-        "text": "翺",
-        "comment": ""
+        "text": "敖",
+        "comment": "VvIvAu~"
+      },
+      {
+        "text": "螯",
+        "comment": "VvIvAu~"
+      },
+      {
+        "text": "璈",
+        "comment": "VvIvVv~"
       }
     ],
     "selectedIndex": 0
@@ -2578,38 +2405,38 @@
     ],
     "selectedIndex": 0
   },
-  "sanpin:yfviv{Down}{Down}{Down}": {
+  "sanpin:ytvvi": {
     "commit": "",
     "buffer": "",
-    "prompt": "yfV 笔 丨一",
+    "prompt": "ytV 笔 一丨",
     "unused": "",
     "candidates": [
       {
-        "text": "虤",
-        "comment": "IvAuVa~"
+        "text": "袁",
+        "comment": "ViViAv~"
       },
       {
-        "text": "齗",
-        "comment": "IvIvUo~"
+        "text": "援",
+        "comment": "ViVuOo~"
       },
       {
-        "text": "龂",
-        "comment": "IvIvUo~"
+        "text": "垣",
+        "comment": "ViVvIa~"
       },
       {
-        "text": "䖗",
-        "comment": "IvAuVa~"
+        "text": "芫",
+        "comment": "ViIvVu~"
       },
       {
-        "text": "䶫",
-        "comment": "IvIvUo~"
+        "text": "塬",
+        "comment": "ViVvUu~"
       },
       {
-        "text": "𢌨",
-        "comment": "IvIvIa~"
+        "text": "橼",
+        "comment": "ViUoAa~"
       }
     ],
-    "selectedIndex": 3
+    "selectedIndex": 0
   },
   "sanpin:{Control+b}bgxherf": {
     "commit": "",
@@ -2661,72 +2488,6 @@
       {
         "text": "冰雪输入法",
         "comment": "调 A₄u₅"
-      }
-    ],
-    "selectedIndex": 0
-  },
-  "sanpin:{Control+b}dlilsixwomr  dlxm": {
-    "commit": "哆垃A梦",
-    "buffer": "",
-    "prompt": "d l x m",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "哆垃A梦",
-        "comment": ""
-      },
-      {
-        "text": "多线",
-        "comment": "调 I₁a₂"
-      },
-      {
-        "text": "多嫌",
-        "comment": "调 I₁v₂"
-      },
-      {
-        "text": "电力项目",
-        "comment": "调 A₂a₃"
-      },
-      {
-        "text": "道路相目",
-        "comment": "调 A₂i₃"
-      },
-      {
-        "text": "丢了性命",
-        "comment": "调 O₂a₃"
-      }
-    ],
-    "selectedIndex": 0
-  },
-  "sanpin:{Control+b}wju2gcotyxb  wgtx": {
-    "commit": "五个彩通信",
-    "buffer": "",
-    "prompt": "w g t x",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "朝贡体系",
-        "comment": "调 A₂u₃"
-      },
-      {
-        "text": "传给他啊",
-        "comment": "调 U₂i₃"
-      },
-      {
-        "text": "网格体系",
-        "comment": "调 V₂u₃"
-      },
-      {
-        "text": "无感通行",
-        "comment": "调 U₂i₃"
-      },
-      {
-        "text": "五个体系",
-        "comment": "调 A₂u₃"
-      },
-      {
-        "text": "车刚停下",
-        "comment": "调 I₂v₃"
       }
     ],
     "selectedIndex": 0
@@ -3159,39 +2920,6 @@
       }
     ],
     "selectedIndex": 5
-  },
-  "sipin:ggtxio1ue21oo  ggtx": {
-    "commit": "5G通信",
-    "buffer": "",
-    "prompt": "g g t x",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "5G通信",
-        "comment": ""
-      },
-      {
-        "text": "功盖天下",
-        "comment": ""
-      },
-      {
-        "text": "乖乖投降",
-        "comment": ""
-      },
-      {
-        "text": "五个体系",
-        "comment": ""
-      },
-      {
-        "text": "高跟拖鞋",
-        "comment": ""
-      },
-      {
-        "text": "搞怪头像",
-        "comment": ""
-      }
-    ],
-    "selectedIndex": 0
   },
   "sipin:haK": {
     "commit": "好了一好",
@@ -4180,39 +3908,6 @@
       },
       {
         "text": "必须输入",
-        "comment": ""
-      }
-    ],
-    "selectedIndex": 0
-  },
-  "sipin:{Control+b}doi la sea mee  dlsm": {
-    "commit": "哆啦A梦",
-    "buffer": "",
-    "prompt": "d l s m",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "哆啦A梦",
-        "comment": ""
-      },
-      {
-        "text": "到了外面",
-        "comment": ""
-      },
-      {
-        "text": "点了外卖",
-        "comment": ""
-      },
-      {
-        "text": "大陆网民",
-        "comment": ""
-      },
-      {
-        "text": "达拉斯买家俱乐部",
-        "comment": ""
-      },
-      {
-        "text": "大连湾牡蛎",
         "comment": ""
       }
     ],
