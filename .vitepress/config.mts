@@ -1,6 +1,6 @@
 import yaml from "@modyfi/vite-plugin-yaml";
 import { viteStaticCopy } from "vite-plugin-static-copy";
-import { defineConfig } from "vitepress";
+import { defineConfig, type DefaultTheme } from "vitepress";
 import { 模拟插件 } from "../src/simulator";
 
 const fileAndStyles: Record<string, string> = {};
@@ -8,6 +8,12 @@ const wasmPath = "node_modules/fcitx5-rime/dist/";
 
 // 各方案的变量，按目录注入到 frontmatter 中，供 components/ 下的公共片段引用
 const 方案变量: Record<string, Record<string, string>> = {
+  "snow-lanpin": { 方案: "lanpin", 名称: "冰雪兰拼", 横: "v" },
+  "snow-hepin": { 方案: "hepin", 名称: "冰雪鹤拼", 横: "e" },
+  "snow-landao": { 方案: "landao", 名称: "冰雪兰道", 横: "v" },
+  "snow-liandao": { 方案: "liandao", 名称: "冰雪莲道", 横: "v" },
+  "snow-hedao": { 方案: "hedao", 名称: "冰雪鹤道", 横: "e" },
+  "snow-huandao": { 方案: "huandao", 名称: "冰雪鹮道", 横: "e" },
   snow1: { 方案: "yipin", 名称: "冰雪一拼", 横: "e" },
   snow3: { 方案: "sanpin", 名称: "冰雪三拼", 横: "v" },
   snow4: { 方案: "sipin", 名称: "冰雪四拼", 横: "e" },
@@ -15,6 +21,25 @@ const 方案变量: Record<string, Record<string, string>> = {
   "snow-qingyun": { 方案: "qingyun", 名称: "冰雪清韵", 横: "e" },
   "snow-feihua": { 方案: "feihua", 名称: "冰雪飞花", 横: "e" },
 };
+
+// 番外继承关系与首页方案表保持一致；每个目录提供独立教程。
+function 番外教程(
+  目录: string,
+  名称: string,
+  派生: DefaultTheme.SidebarItem[] = [],
+): DefaultTheme.SidebarItem {
+  return {
+    text: 名称,
+    link: `/${目录}/`,
+    collapsed: false,
+    items: [
+      { text: "拼写规则", link: `/${目录}/spelling` },
+      { text: "顶功编码", link: `/${目录}/basic` },
+      { text: "高级功能", link: `/${目录}/advanced` },
+      ...派生,
+    ],
+  };
+}
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
@@ -27,10 +52,36 @@ export default defineConfig({
       { text: "冰雪之道", link: "/philosophy" },
       { text: "冰雪奇缘", link: "/snow" },
       { text: "冰雪四拼", link: "/snow4/" },
-      { text: "冰雪三拼", link: "/snow3/" },
+      {
+        text: "冰雪三拼",
+        items: [
+          { text: "冰雪三拼", link: "/snow3/" },
+          { text: "🌺 冰雪兰拼", link: "/snow-lanpin/" },
+          { text: "🪽 冰雪鹤拼", link: "/snow-hepin/" },
+        ],
+      },
       { text: "冰雪二拼", link: "/snow2/" },
       { text: "冰雪一拼", link: "/snow1/" },
-      { text: "冰雪键道", link: "/snow-jiandao/" },
+      {
+        text: "冰雪键道",
+        items: [
+          { text: "冰雪键道", link: "/snow-jiandao/" },
+          {
+            text: "兰系",
+            items: [
+              { text: "🌺 冰雪兰道", link: "/snow-landao/" },
+              { text: "　🎵 冰雪莲道", link: "/snow-liandao/" },
+            ],
+          },
+          {
+            text: "鹤系",
+            items: [
+              { text: "🪽 冰雪鹤道", link: "/snow-hedao/" },
+              { text: "　🎵 冰雪鹮道", link: "/snow-huandao/" },
+            ],
+          },
+        ],
+      },
       { text: "冰雪清韵", link: "/snow-qingyun/" },
       { text: "冰雪飞花", link: "/snow-feihua/" },
       { text: "工具", items: [{ text: "冰雪注音", link: "/pronunciation" }] },
@@ -67,6 +118,8 @@ export default defineConfig({
             { text: "拼写规则", link: "/snow3/spelling" },
             { text: "顶功编码", link: "/snow3/basic" },
             { text: "高级功能", link: "/snow3/advanced" },
+            番外教程("snow-lanpin", "🌺 冰雪兰拼"),
+            番外教程("snow-hepin", "🪽 冰雪鹤拼"),
           ],
         },
         {
@@ -92,6 +145,12 @@ export default defineConfig({
           items: [
             { text: "顶功编码", link: "/snow-jiandao/basic" },
             { text: "高级功能", link: "/snow-jiandao/advanced" },
+            番外教程("snow-landao", "🌺 冰雪兰道", [
+              番外教程("snow-liandao", "🎵 冰雪莲道"),
+            ]),
+            番外教程("snow-hedao", "🪽 冰雪鹤道", [
+              番外教程("snow-huandao", "🎵 冰雪鹮道"),
+            ]),
           ],
         },
         {
