@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: ChenZhu-Xie/rime-snow-pinyin
-          ref: 06231d560068f9d05426b9eb8bb75751dff06909
+          ref: 0c0f8e977510773cbd4182b8a7589c37a2d4c369
           submodules: true
           path: rime-snow-pinyin
       - uses: oven-sh/setup-bun@v2
@@ -41,6 +41,7 @@ jobs:
           bun rime-snow-pinyin/scripts/prepare-runtime-assets.ts
           cp rime-snow-pinyin/spec/fixtures/default.yaml rime-snow-pinyin/default.yaml
           cp rime-snow-pinyin/deps/rime-radical-pinyin/radical_pinyin.{schema,dict}.yaml rime-snow-pinyin/
+          curl -fsSL --retry 3 "https://raw.githubusercontent.com/rime/librime/$revision/data/minimal/essay.txt" -o rime-snow-pinyin/essay.txt
           mkdir -p rime-snow-pinyin/opencc
           cp /usr/share/opencc/* rime-snow-pinyin/opencc/
           cd rime-snow-pinyin
@@ -63,6 +64,7 @@ jobs:
           const current = JSON.parse(readFileSync('src/simulation.json', 'utf8'));
           writeFileSync('src/simulation.json', JSON.stringify({...original, ...current}, null, 2) + '\n');
           TS
+          bun test ./src/simulator.test.ts
           bun audit-examples.ts
           rm audit-examples.ts
           bun run build-only

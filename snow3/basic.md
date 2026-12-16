@@ -6,15 +6,15 @@ const 输入后置二 = "sanpin:bgxhi";
 
 const 动态码长词 = "史诗";
 const 输入码长一 = "sanpin:ekek";
-const 输入码长二 = "sanpin:ekekii";
-const 输入码长三 = "sanpin:ekekiiekek";
+const 输入码长二 = "sanpin:ekekui";
+const 输入码长三 = "sanpin:ekekuiekek";
 
 const 输入缓冲造词一 = "sanpin:{Control+b}bgxherf";
 const 输入缓冲造词二 = "sanpin:{Control+b}bgxherf ";
 const 输入缓冲造词三 = "sanpin:{Control+b}bgxherf  bxerF";
 
 const 输入英数一 = "sanpin:{Control+b}wju2gcotyxb  wgtx";
-const 输入英数二 = "sanpin:{Control+b}dlilasvxwomr  dlxm";
+const 输入英数二 = "sanpin:{Control+b}dlilsixwomr  dlxm";
 
 const 输入固定 = "sanpin:bmms{Control+slash}";
 const 输入取消固定一 = "sanpin:ybck{Control+slash}";
@@ -39,7 +39,7 @@ const 输入后移二 = "sanpin:jmdz{Control+slash}{Down}{Control+slash}{Up}{Con
 
 | 操作 | 按键 |
 | --- | --- |
-| 确认首选 | 空格 |
+| 确认当前高亮项 | 空格 |
 | 选择第 2～6 项 | `2`、`3`、`8`、`9`、`0` |
 | 下一页、上一页 | `Tab`、翻页后的 `Shift+Tab` |
 | 删除编码、取消当前输入 | `BackSpace`、`Escape` |

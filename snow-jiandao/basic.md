@@ -38,7 +38,7 @@ const 输入后移二 = "jiandao:jmdz{Control+slash}{Down}{Control+slash}{Up}{Co
 
 | 操作 | 按键 |
 | --- | --- |
-| 确认首选 | 空格 |
+| 确认当前高亮项 | 空格 |
 | 选择第 2～6 项 | `2`、`3`、`8`、`9`、`0` |
 | 下一页、上一页 | `Tab`、翻页后的 `Shift+Tab` |
 | 删除编码、取消当前输入 | `BackSpace`、`Escape` |
