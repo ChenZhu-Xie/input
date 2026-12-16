@@ -7,8 +7,6 @@ const 输入注解二 = "yipin:sgi{Release+s}{Release+g}{Release+i}{Control+q}";
 
 # 高级功能
 
-<!--@include: ../components/shortcuts.md#help-->
-
 ## Unicode 注解
 
 <!--@include: ../components/advanced.md#unicode-->
@@ -58,6 +56,8 @@ const 输入注解二 = "yipin:sgi{Release+s}{Release+g}{Release+i}{Control+q}";
 冰雪一拼与其他方案共用音节码用户词典，可以同步已有词频；固定简码由本方案的固定词表提供。个人词库和调频设置见[词库设置](./basic#词库设置)，补丁文件和备份见[个性化与数据管理](/#个性化与数据管理)，常见操作见本页的[编辑与切换](#编辑与切换)。
 
 ## 编辑与切换
+
+<!--@include: ../components/shortcuts.md#help-->
 
 <!--@include: ../components/shortcuts.md#editing-->本方案的退格按音节删除；选词和翻页的功能并击见上文，方括号先处理单字追加、重复及以词定字，未接管时用于翻页。
 

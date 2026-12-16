@@ -18,8 +18,6 @@ const 输入重复 = "qingyun:cfu? `";
 
 # 高级功能
 
-<!--@include: ../components/shortcuts.md#help-->
-
 ## Unicode 注解
 
 <!--@include: ../components/advanced.md#unicode-->
@@ -90,6 +88,8 @@ patch:
 <!--@include: ../components/advanced.md#shape-sources-->
 
 ## 编辑与切换
+
+<!--@include: ../components/shortcuts.md#help-->
 
 <!--@include: ../components/shortcuts.md#editing-->
 

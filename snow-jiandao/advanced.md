@@ -23,8 +23,6 @@ const 输入脚本二 = "jiandao:o1234*5678";
 
 # 高级功能
 
-<!--@include: ../components/shortcuts.md#help-->
-
 ## Unicode 注解
 
 <!--@include: ../components/advanced.md#unicode-->
@@ -79,6 +77,8 @@ const 输入脚本二 = "jiandao:o1234*5678";
 <!--@include: ../components/advanced.md#shape-sources-->
 
 ## 编辑与切换
+
+<!--@include: ../components/shortcuts.md#help-->
 
 <!--@include: ../components/shortcuts.md#editing-->
 

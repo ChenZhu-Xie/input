@@ -29,8 +29,6 @@ const 输入辅助码六 = "sipin:fa1s";
 
 # 高级功能
 
-<!--@include: ../components/shortcuts.md#help-->
-
 ## Unicode 注解
 
 <!--@include: ../components/advanced.md#unicode-->
@@ -110,6 +108,8 @@ const 输入辅助码六 = "sipin:fa1s";
 <!--@include: ../components/advanced.md#shape-sources-->
 
 ## 编辑与切换
+
+<!--@include: ../components/shortcuts.md#help-->
 
 <!--@include: ../components/shortcuts.md#editing-->
 

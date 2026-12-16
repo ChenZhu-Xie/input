@@ -51,8 +51,6 @@ features:
 
 本页内容：[下载安装](#下载安装) · [更新与常见问题](#更新与常见问题) · [手机皮肤](#手机皮肤) · [个性化与数据管理](#个性化与数据管理) · [了解方案](#了解方案)。
 
-<!--@include: ./components/shortcuts.md#help-->
-
 ## 下载安装
 
 首先安装对应于您的平台的 [Rime 输入法](https://rime.im)前端。在各个平台上，我们推荐的前端分别是：
@@ -64,7 +62,7 @@ features:
 - iOS：[元书输入法](https://apps.apple.com/us/app/%E5%85%83%E4%B9%A6%E8%BE%93%E5%85%A5%E6%B3%95/id6744464701?l=zh-Hans-CN)
 - HarmonyOS：[超越输入法](https://appgallery.huawei.com/app/detail?id=app.flytype.hmos.bim&channelId=SHARE)
 
-从[冰雪拼音发布页面](https://github.com/rimeinn/rime-snow-pinyin/releases/latest)下载 `snow-pinyin.zip`，安装原有五套主方案，然后启用所需的方案。手机键盘外观另见[手机皮肤](#手机皮肤)。
+从[冰雪拼音发布页面](https://github.com/ChenZhu-Xie/rime-snow-pinyin/releases/latest)下载 `snow-pinyin.zip`，安装原有五套主方案，然后启用所需的方案。手机键盘外观另见[手机皮肤](#手机皮肤)。
 
 ### 番外方案与完整安装包
 
@@ -114,9 +112,11 @@ patch:
 - **更新后行为没有变化**：重新部署，并检查个人补丁是否仍覆盖了新版配置。备份后可以暂时移开相关 `*.custom.yaml` 来定位问题。
 - **网页示例与本机首选不同**：动态调频会根据个人使用改变排序。先检查编码、模式和候选列表；网页演示不包含您的个人词频。
 
+<!--@include: ./components/shortcuts.md#help-->
+
 ## 手机皮肤
 
-同文输入法（Android）、元书输入法（iOS、Android）与超越输入法（HarmonyOS）提供相同的七组布局。请从[冰雪拼音发布页面](https://github.com/rimeinn/rime-snow-pinyin/releases/latest)按所用输入法下载皮肤包；六套番外及鸿蒙主题也可从[番外方案发布页面](https://github.com/ChenZhu-Xie/rime-snow-pinyin/releases/latest)下载：
+同文输入法（Android）、元书输入法（iOS、Android）与超越输入法（HarmonyOS）提供相同的七组布局。请从[冰雪拼音发布页面](https://github.com/ChenZhu-Xie/rime-snow-pinyin/releases/latest)按所用输入法下载皮肤包；六套番外及鸿蒙主题也可从[番外方案发布页面](https://github.com/ChenZhu-Xie/rime-snow-pinyin/releases/latest)下载：
 
 | 前端 | 下载文件 | 使用的皮肤文件 |
 | --- | --- | --- |
@@ -190,7 +190,7 @@ patch:
 
 ### 更新皮肤
 
-下载对应输入法的新版皮肤包：同文替换所用的 `.trime.yaml` 文件后重新部署并选择主题；元书重新导入所用的 `.cskin` 并启用。自己修改过的皮肤先另存备份。希望自行生成或修改布局的用户，可参考仓库的[皮肤生成说明](https://github.com/rimeinn/rime-snow-pinyin/blob/main/AGENTS.md#皮肤)。
+下载对应输入法的新版皮肤包：同文替换所用的 `.trime.yaml` 文件后重新部署并选择主题；元书重新导入所用的 `.cskin` 并启用。自己修改过的皮肤先另存备份。希望自行生成或修改布局的用户，可参考仓库的[皮肤生成说明](https://github.com/ChenZhu-Xie/rime-snow-pinyin/blob/main/AGENTS.md#皮肤)。
 
 ## 个性化与数据管理
 
