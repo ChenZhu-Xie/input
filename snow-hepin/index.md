@@ -1,8 +1,10 @@
 # 冰雪鹤拼
 
-🪽 二码无调、三码带调音节无重的兰拼。本方案使用 21×26 键域，方案标识为 `snow_hepin`，是[冰雪兰拼](/snow-lanpin/)的番外方案。
+[冰雪兰拼](/snow-lanpin/)的 AUBB 式拓展：🪽 二码无调、三码带调音节无重的[兰拼](/snow-lanpin/)。
 
-可以把它理解为廿六双拼的顶功版：常用 399 音节的无调双拼两码无重，补入声调后仍可按三拼方式输入。
+可以把它理解为[廿六双拼](https://github.com/arsenali/rime-triple-pinyin-lishi26)的（顶功＋极致优化）版：[常用 399 音节](https://github.com/more-14-different/shuangpin-layout-benchmark#common399)的无调双拼两码无重；补入第 3 码声调后，对应带调音节无重，且立马可以顶功。
+
+本方案基于冰雪一二三四五字以上[带调含频词库](https://github.com/ChenZhu-Xie/rime-snow-pinyin/blob/main/snow_pinyin.base.dict.yaml)，在尽可能优先满足「标准编码 ∧ 零选重」（对于词库中任意某个需跟打的字词）的前提下，以「高速度 ～ 短码长 × (强人体工学|高运指速度)」为主要性能目标，固定[五辅键的排列](https://github.com/ChenZhu-Xie/rime-snow-pinyin/blob/main/docs/hedao.md)，联合优化 21×26 键域双拼的声韵分布，在上述约束下压低方案整体在[冰雪词库](https://github.com/ChenZhu-Xie/rime-snow-pinyin/blob/main/README.md#关于词库的说明)下的 [CKT 6.1 v7](https://github.com/more-14-different/shuangpin-layout-benchmark/blob/main/research/notes/2026-12-08-ckt61-pair-merge-r11.md) 属性，同时兼顾[「记忆」](https://github.com/more-14-different/shuangpin-layout-benchmark#指标速读与口径)与人体工学。当前与[冰雪鹤道](/snow-hedao/)共用无调双拼布局，具体采用与研究来源见[布局对照](https://github.com/more-14-different/shuangpin-layout-benchmark#production-layouts)。
 
 ![冰雪鹤拼键位图](/keymaps/snow_hepin.svg)
 

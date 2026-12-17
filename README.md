@@ -39,7 +39,7 @@
 > 🌺 标记兰系，🪽 标记鹤系，🎵 表示声调合入双拼第二码。
 >
 > - 🪽 冰雪鹤拼是[廿六双拼](https://github.com/arsenali/rime-triple-pinyin-lishi26)的顶功版。
-> - 🪽 冰雪鹤道是[声笔小鹤](https://sbxlm.github.io/sbxh/)的加强版。
+> - 🪽 冰雪鹤道是[声笔小鹤](https://github.com/sbsrf/sbsrf)的加强版。
 > - 🎵 冰雪鹮道是 21×26 尺寸的[冰雪二拼](https://input.tansongchen.com/snow2/)。
 
 ### 安装输入方案
