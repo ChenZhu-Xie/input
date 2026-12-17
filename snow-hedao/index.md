@@ -1,6 +1,6 @@
 # 冰雪鹤道
 
-[冰雪兰道](/snow-landao/)的 AUBB 式拓展：🪽 与[冰雪鹤拼](/snow-hepin/)共用布局、常用 399 音节无重的[兰道](/snow-landao/)。
+[冰雪兰道](/snow-landao/index)的 AUBB 式拓展：🪽 与[冰雪鹤拼](/snow-hepin/index)共用布局、常用 399 音节无重的[兰道](/snow-landao/index)。
 
 可以把它理解为[声笔小鹤](https://github.com/sbsrf/sbsrf)的加强版：使用 21×26 键域，将平翘舌分开，在[常用 399 音节](https://github.com/more-14-different/shuangpin-layout-benchmark#common399)内实现两码无重、没有飞键，再以键道形辅区分同音字词，保留简词、词长选择与连接等功能。
 
@@ -21,4 +21,4 @@ patch:
     - schema: snow_hedao
 ```
 
-其他番外方案：[冰雪兰拼](/snow-lanpin/) · [冰雪兰道](/snow-landao/) · [冰雪鹤拼](/snow-hepin/) · [冰雪莲道](/snow-liandao/) · [冰雪鹮道](/snow-huandao/)。
+其他番外方案：[冰雪兰拼](/snow-lanpin/index) · [冰雪兰道](/snow-landao/index) · [冰雪鹤拼](/snow-hepin/index) · [冰雪莲道](/snow-liandao/index) · [冰雪鹮道](/snow-huandao/index)。

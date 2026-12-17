@@ -6,23 +6,23 @@
 
 <div class="snow-keymap-grid">
 
-<figure><a href="/keymaps/snow_sipin.svg" target="_blank" rel="noopener"><img src="/keymaps/snow_sipin.svg" alt="冰雪四拼键位图" loading="lazy"></a><figcaption><a href="/snow4/">冰雪四拼</a></figcaption></figure>
+<figure><a href="/keymaps/snow_sipin.svg" target="_blank" rel="noopener"><img src="/keymaps/snow_sipin.svg" alt="冰雪四拼键位图" loading="lazy"></a><figcaption><a href="/snow4/index.html">冰雪四拼</a></figcaption></figure>
 
-<figure><a href="/keymaps/snow_liandao.svg" target="_blank" rel="noopener"><img src="/keymaps/snow_liandao.svg" alt="冰雪莲道键位图" loading="lazy"></a><figcaption><a href="/snow-liandao/">冰雪莲道</a></figcaption></figure>
+<figure><a href="/keymaps/snow_liandao.svg" target="_blank" rel="noopener"><img src="/keymaps/snow_liandao.svg" alt="冰雪莲道键位图" loading="lazy"></a><figcaption><a href="/snow-liandao/index.html">冰雪莲道</a></figcaption></figure>
 
-<figure><a href="/keymaps/snow_huandao.svg" target="_blank" rel="noopener"><img src="/keymaps/snow_huandao.svg" alt="冰雪鹮道键位图" loading="lazy"></a><figcaption><a href="/snow-huandao/">冰雪鹮道</a></figcaption></figure>
+<figure><a href="/keymaps/snow_huandao.svg" target="_blank" rel="noopener"><img src="/keymaps/snow_huandao.svg" alt="冰雪鹮道键位图" loading="lazy"></a><figcaption><a href="/snow-huandao/index.html">冰雪鹮道</a></figcaption></figure>
 
-<figure><a href="/keymaps/snow_jiandao.svg" target="_blank" rel="noopener"><img src="/keymaps/snow_jiandao.svg" alt="冰雪键道键位图" loading="lazy"></a><figcaption><a href="/snow-jiandao/">冰雪键道</a></figcaption></figure>
+<figure><a href="/keymaps/snow_jiandao.svg" target="_blank" rel="noopener"><img src="/keymaps/snow_jiandao.svg" alt="冰雪键道键位图" loading="lazy"></a><figcaption><a href="/snow-jiandao/index.html">冰雪键道</a></figcaption></figure>
 
-<figure><a href="/keymaps/snow_landao.svg" target="_blank" rel="noopener"><img src="/keymaps/snow_landao.svg" alt="冰雪兰道键位图" loading="lazy"></a><figcaption><a href="/snow-landao/">冰雪兰道</a></figcaption></figure>
+<figure><a href="/keymaps/snow_landao.svg" target="_blank" rel="noopener"><img src="/keymaps/snow_landao.svg" alt="冰雪兰道键位图" loading="lazy"></a><figcaption><a href="/snow-landao/index.html">冰雪兰道</a></figcaption></figure>
 
-<figure><a href="/keymaps/snow_hedao.svg" target="_blank" rel="noopener"><img src="/keymaps/snow_hedao.svg" alt="冰雪鹤道键位图" loading="lazy"></a><figcaption><a href="/snow-hedao/">冰雪鹤道</a></figcaption></figure>
+<figure><a href="/keymaps/snow_hedao.svg" target="_blank" rel="noopener"><img src="/keymaps/snow_hedao.svg" alt="冰雪鹤道键位图" loading="lazy"></a><figcaption><a href="/snow-hedao/index.html">冰雪鹤道</a></figcaption></figure>
 
-<figure><a href="/keymaps/snow_sanpin.svg" target="_blank" rel="noopener"><img src="/keymaps/snow_sanpin.svg" alt="冰雪三拼键位图" loading="lazy"></a><figcaption><a href="/snow3/">冰雪三拼</a></figcaption></figure>
+<figure><a href="/keymaps/snow_sanpin.svg" target="_blank" rel="noopener"><img src="/keymaps/snow_sanpin.svg" alt="冰雪三拼键位图" loading="lazy"></a><figcaption><a href="/snow3/index.html">冰雪三拼</a></figcaption></figure>
 
-<figure><a href="/keymaps/snow_lanpin.svg" target="_blank" rel="noopener"><img src="/keymaps/snow_lanpin.svg" alt="冰雪兰拼键位图" loading="lazy"></a><figcaption><a href="/snow-lanpin/">冰雪兰拼</a></figcaption></figure>
+<figure><a href="/keymaps/snow_lanpin.svg" target="_blank" rel="noopener"><img src="/keymaps/snow_lanpin.svg" alt="冰雪兰拼键位图" loading="lazy"></a><figcaption><a href="/snow-lanpin/index.html">冰雪兰拼</a></figcaption></figure>
 
-<figure><a href="/keymaps/snow_hepin.svg" target="_blank" rel="noopener"><img src="/keymaps/snow_hepin.svg" alt="冰雪鹤拼键位图" loading="lazy"></a><figcaption><a href="/snow-hepin/">冰雪鹤拼</a></figcaption></figure>
+<figure><a href="/keymaps/snow_hepin.svg" target="_blank" rel="noopener"><img src="/keymaps/snow_hepin.svg" alt="冰雪鹤拼键位图" loading="lazy"></a><figcaption><a href="/snow-hepin/index.html">冰雪鹤拼</a></figcaption></figure>
 
 </div>
 

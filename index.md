@@ -26,25 +26,25 @@ hero:
 features:
   - title: 冰雪四拼
     details: 音码、主打词组、二三四码顶
-    link: /snow4/
+    link: /snow4/index
   - title: 冰雪三拼
     details: 音码、主打词组、(二)三四码顶
-    link: /snow3/
+    link: /snow3/index
   - title: 冰雪二拼
     details: 音形码、字词均衡、(二)三四码顶
-    link: /snow2/
+    link: /snow2/index
   - title: 冰雪一拼
     details: 音形码、字词均衡、一码顶、并击
-    link: /snow1/
+    link: /snow1/index
   - title: 冰雪键道
     details: 音形码、字词均衡、(二)三四码顶
-    link: /snow-jiandao/
+    link: /snow-jiandao/index
   - title: 冰雪飞花
     details: 音形码、主打单字、二码顶
-    link: /snow-feihua/
+    link: /snow-feihua/index
   - title: 冰雪清韵
     details: 形码、主打单字、前缀码
-    link: /snow-qingyun/
+    link: /snow-qingyun/index
 ---
 
 冰雪拼音是一系列以普通话拼音为基础的中文输入方案。它们充分利用汉字的字音信息来实现自然优雅的编码；它们使用先进的离散优化技术和顶功技术来设计，使得编码十分高效；它们配备了智能算法，通过学习用户的语言习惯来个性化输入体验。您可以点击链接加入群聊【冰雪拼音】与群友一同交流：https://qm.qq.com/q/vI6avK1YT6 。

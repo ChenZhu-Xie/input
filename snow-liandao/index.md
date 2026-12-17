@@ -1,10 +1,10 @@
 # 冰雪莲道
 
-[冰雪兰道](/snow-landao/)的带调双拼番外方案：🎵 共用兰道声母布局、将声调合入韵组的[兰道](/snow-landao/)。
+[冰雪兰道](/snow-landao/index)的带调双拼番外方案：🎵 共用兰道声母布局、将声调合入韵组的[兰道](/snow-landao/index)。
 
 本方案使用 21×21 键域，在两码内表达声韵调，没有飞键；二、三声共码，一声与轻声共码，后续以纯形辅区分同码字词。普通声母仅 `k→s`、`p→c` 两处乱序，并以四列同列同韵等规则降低韵组的记忆负担。
 
-本方案基于冰雪一二三四五字以上[带调含频词库](https://github.com/ChenZhu-Xie/rime-snow-pinyin/blob/main/snow_pinyin.base.dict.yaml)，在尽可能优先满足「标准编码 ∧ 零选重」的前提下，以「高速度 ～ 短码长 × (强人体工学|高运指速度)」为主要性能目标，固定[冰雪兰道](/snow-landao/)的五辅键语义，联合优化声母、韵组及声调分区，在[「记忆」](https://github.com/more-14-different/shuangpin-layout-benchmark#指标速读与口径)、声母乱序度与双小指负荷之间取舍。[同列研究](https://github.com/more-14-different/shuangpin-layout-benchmark/blob/main/research/notes/2026-12-01-samecol-2121-report.md)以 CKT v5.2 搜索，后续按[冰雪词库](https://github.com/ChenZhu-Xie/rime-snow-pinyin/blob/main/README.md#关于词库的说明)下的 [CKT 6.1 v7](https://github.com/more-14-different/shuangpin-layout-benchmark/blob/main/research/notes/2026-12-08-ckt61-pair-merge-r11.md) 复评布局和词组取辅顺序；当前采用与来源见[布局对照](https://github.com/more-14-different/shuangpin-layout-benchmark#production-layouts)。
+本方案基于冰雪一二三四五字以上[带调含频词库](https://github.com/ChenZhu-Xie/rime-snow-pinyin/blob/main/snow_pinyin.base.dict.yaml)，在尽可能优先满足「标准编码 ∧ 零选重」的前提下，以「高速度 ～ 短码长 × (强人体工学|高运指速度)」为主要性能目标，固定[冰雪兰道](/snow-landao/index)的五辅键语义，联合优化声母、韵组及声调分区，在[「记忆」](https://github.com/more-14-different/shuangpin-layout-benchmark#指标速读与口径)、声母乱序度与双小指负荷之间取舍。[同列研究](https://github.com/more-14-different/shuangpin-layout-benchmark/blob/main/research/notes/2026-12-01-samecol-2121-report.md)以 CKT v5.2 搜索，后续按[冰雪词库](https://github.com/ChenZhu-Xie/rime-snow-pinyin/blob/main/README.md#关于词库的说明)下的 [CKT 6.1 v7](https://github.com/more-14-different/shuangpin-layout-benchmark/blob/main/research/notes/2026-12-08-ckt61-pair-merge-r11.md) 复评布局和词组取辅顺序；当前采用与来源见[布局对照](https://github.com/more-14-different/shuangpin-layout-benchmark#production-layouts)。
 
 ![冰雪莲道键位图](/keymaps/snow_liandao.svg)
 
@@ -21,4 +21,4 @@ patch:
     - schema: snow_liandao
 ```
 
-其他番外方案：[冰雪兰拼](/snow-lanpin/) · [冰雪兰道](/snow-landao/) · [冰雪鹤拼](/snow-hepin/) · [冰雪鹤道](/snow-hedao/) · [冰雪鹮道](/snow-huandao/)。
+其他番外方案：[冰雪兰拼](/snow-lanpin/index) · [冰雪兰道](/snow-landao/index) · [冰雪鹤拼](/snow-hepin/index) · [冰雪鹤道](/snow-hedao/index) · [冰雪鹮道](/snow-huandao/index)。

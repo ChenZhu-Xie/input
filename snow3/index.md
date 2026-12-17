@@ -14,7 +14,7 @@ import Input from '../components/Input.vue'
 
 冰雪三拼是**使用普通话带调拼音的**、**以词为单位的**、**顶功类**输入方案。它改编自[星空键道](https://xkinput.github.io)，但用声调取代了键道的笔画和字根辅助码，使得输入体验更加纯粹易用。
 
-可以把它理解为[冰雪键道](/snow-jiandao/)的调辅版：声韵两码沿用[星空键道布局](https://github.com/xkinput/KeyTao)，第三码用五个声调键区分同音字词。它保留原布局的飞键规则，以较少的新增记忆换取带调拼音与词组顶功；重新设计双拼、去掉飞键的分支见[冰雪兰拼](/snow-lanpin/)，扩展为 21×26、常用音节两码无重的分支见[冰雪鹤拼](/snow-hepin/)。
+可以把它理解为[冰雪键道](/snow-jiandao/index)的调辅版：声韵两码沿用[星空键道布局](https://github.com/xkinput/KeyTao)，第三码用五个声调键区分同音字词。它保留原布局的飞键规则，以较少的新增记忆换取带调拼音与词组顶功；重新设计双拼、去掉飞键的分支见[冰雪兰拼](/snow-lanpin/index)，扩展为 21×26、常用音节两码无重的分支见[冰雪鹤拼](/snow-hepin/index)。
 
 本方案使用[冰雪词库](https://github.com/ChenZhu-Xie/rime-snow-pinyin/blob/main/README.md#关于词库的说明)及多字词[带调含频词库](https://github.com/ChenZhu-Xie/rime-snow-pinyin/blob/main/snow_pinyin.base.dict.yaml)，以声调、动态码长与自动造词缩短常用表达的编码。后续布局研究以经典冰雪三拼和冰雪键道作为 [CKT 6.1 v7](https://github.com/more-14-different/shuangpin-layout-benchmark/blob/main/research/notes/2026-12-08-ckt61-pair-merge-r11.md) 的归一化参考，比较各番外方案在「标准编码 ∧ 零选重」目标下的码长、人体工学与[「记忆」](https://github.com/more-14-different/shuangpin-layout-benchmark#指标速读与口径)取舍；两套经典方案的同参数主分均值为 10。
 

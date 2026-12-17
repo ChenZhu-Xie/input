@@ -1,10 +1,10 @@
 # 冰雪兰拼
 
-[冰雪三拼](/snow3/)的番外方案：🌺 重新设计双拼、没有飞键的[三拼](/snow3/)。
+[冰雪三拼](/snow3/index)的番外方案：🌺 重新设计双拼、没有飞键的[三拼](/snow3/index)。
 
 由于没有飞键，需要有 2 个普通声母乱序（其它同声同键）度，以达到几乎最优的「低记忆-高速度」前沿。
 
-本方案基于冰雪一二三四五字以上[带调含频词库](https://github.com/ChenZhu-Xie/rime-snow-pinyin/blob/main/snow_pinyin.base.dict.yaml)，在尽可能优先满足「标准编码 ∧ 零选重」（对于词库中任意某个需跟打的字词）的前提下，以「高速度 ～ 短码长 × (强人体工学|高运指速度)」为主要性能目标，固定[冰雪三拼](/snow3/)五辅的排列不动，联合优化 21×21 键域双拼的声韵分布，在上述约束下压低方案整体在[冰雪词库](https://github.com/ChenZhu-Xie/rime-snow-pinyin/blob/main/README.md#关于词库的说明)下的 [CKT 6.1 v7](https://github.com/more-14-different/shuangpin-layout-benchmark/blob/main/research/notes/2026-12-08-ckt61-pair-merge-r11.md) 属性，同时兼顾[「记忆」](https://github.com/more-14-different/shuangpin-layout-benchmark#指标速读与口径)与人体工学。当前与[冰雪兰道](/snow-landao/)共用无调双拼布局，具体采用与研究来源见[布局对照](https://github.com/more-14-different/shuangpin-layout-benchmark#production-layouts)。
+本方案基于冰雪一二三四五字以上[带调含频词库](https://github.com/ChenZhu-Xie/rime-snow-pinyin/blob/main/snow_pinyin.base.dict.yaml)，在尽可能优先满足「标准编码 ∧ 零选重」（对于词库中任意某个需跟打的字词）的前提下，以「高速度 ～ 短码长 × (强人体工学|高运指速度)」为主要性能目标，固定[冰雪三拼](/snow3/index)五辅的排列不动，联合优化 21×21 键域双拼的声韵分布，在上述约束下压低方案整体在[冰雪词库](https://github.com/ChenZhu-Xie/rime-snow-pinyin/blob/main/README.md#关于词库的说明)下的 [CKT 6.1 v7](https://github.com/more-14-different/shuangpin-layout-benchmark/blob/main/research/notes/2026-12-08-ckt61-pair-merge-r11.md) 属性，同时兼顾[「记忆」](https://github.com/more-14-different/shuangpin-layout-benchmark#指标速读与口径)与人体工学。当前与[冰雪兰道](/snow-landao/index)共用无调双拼布局，具体采用与研究来源见[布局对照](https://github.com/more-14-different/shuangpin-layout-benchmark#production-layouts)。
 
 ![冰雪兰拼键位图](/keymaps/snow_lanpin.svg)
 
@@ -21,4 +21,4 @@ patch:
     - schema: snow_lanpin
 ```
 
-其他番外方案：[冰雪兰道](/snow-landao/) · [冰雪鹤拼](/snow-hepin/) · [冰雪鹤道](/snow-hedao/) · [冰雪莲道](/snow-liandao/) · [冰雪鹮道](/snow-huandao/)。
+其他番外方案：[冰雪兰道](/snow-landao/index) · [冰雪鹤拼](/snow-hepin/index) · [冰雪鹤道](/snow-hedao/index) · [冰雪莲道](/snow-liandao/index) · [冰雪鹮道](/snow-huandao/index)。

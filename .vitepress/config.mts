@@ -41,7 +41,7 @@ function 番外教程(
 ): DefaultTheme.SidebarItem {
   return {
     text: 名称,
-    link: `/${目录}/`,
+    link: `/${目录}/index`,
     collapsed: false,
     items: [
       { text: "拼写规则", link: `/${目录}/spelling` },
@@ -62,39 +62,39 @@ export default defineConfig({
     nav: [
       { text: "冰雪之道", link: "/philosophy" },
       { text: "冰雪奇缘", link: "/snow" },
-      { text: "冰雪四拼", link: "/snow4/" },
+      { text: "冰雪四拼", link: "/snow4/index" },
       {
         text: "冰雪三拼",
         items: [
-          { text: "冰雪三拼", link: "/snow3/" },
-          { text: "🌺 冰雪兰拼", link: "/snow-lanpin/" },
-          { text: "🪽 冰雪鹤拼", link: "/snow-hepin/" },
+          { text: "冰雪三拼", link: "/snow3/index" },
+          { text: "🌺 冰雪兰拼", link: "/snow-lanpin/index" },
+          { text: "🪽 冰雪鹤拼", link: "/snow-hepin/index" },
         ],
       },
-      { text: "冰雪二拼", link: "/snow2/" },
-      { text: "冰雪一拼", link: "/snow1/" },
+      { text: "冰雪二拼", link: "/snow2/index" },
+      { text: "冰雪一拼", link: "/snow1/index" },
       {
         text: "冰雪键道",
         items: [
-          { text: "冰雪键道", link: "/snow-jiandao/" },
+          { text: "冰雪键道", link: "/snow-jiandao/index" },
           {
             text: "兰系",
             items: [
-              { text: "🌺 冰雪兰道", link: "/snow-landao/" },
-              { text: "　🎵 冰雪莲道", link: "/snow-liandao/" },
+              { text: "🌺 冰雪兰道", link: "/snow-landao/index" },
+              { text: "　🎵 冰雪莲道", link: "/snow-liandao/index" },
             ],
           },
           {
             text: "鹤系",
             items: [
-              { text: "🪽 冰雪鹤道", link: "/snow-hedao/" },
-              { text: "　🎵 冰雪鹮道", link: "/snow-huandao/" },
+              { text: "🪽 冰雪鹤道", link: "/snow-hedao/index" },
+              { text: "　🎵 冰雪鹮道", link: "/snow-huandao/index" },
             ],
           },
         ],
       },
-      { text: "冰雪清韵", link: "/snow-qingyun/" },
-      { text: "冰雪飞花", link: "/snow-feihua/" },
+      { text: "冰雪清韵", link: "/snow-qingyun/index" },
+      { text: "冰雪飞花", link: "/snow-feihua/index" },
       { text: "工具", items: [{ text: "冰雪注音", link: "/pronunciation" }] },
     ],
 
@@ -113,7 +113,7 @@ export default defineConfig({
         { text: "冰雪奇缘", link: "/snow", items: [] },
         {
           text: "冰雪四拼",
-          link: "/snow4/",
+          link: "/snow4/index",
           items: [
             { text: "拼写规则", link: "/snow4/spelling" },
             { text: "顶功编码", link: "/snow4/basic" },
@@ -124,7 +124,7 @@ export default defineConfig({
         },
         {
           text: "冰雪三拼",
-          link: "/snow3/",
+          link: "/snow3/index",
           items: [
             { text: "拼写规则", link: "/snow3/spelling" },
             { text: "顶功编码", link: "/snow3/basic" },
@@ -135,7 +135,7 @@ export default defineConfig({
         },
         {
           text: "冰雪二拼",
-          link: "/snow2/",
+          link: "/snow2/index",
           items: [
             { text: "拼写规则", link: "/snow2/spelling" },
             { text: "前缀编码", link: "/snow2/basic" },
@@ -143,7 +143,7 @@ export default defineConfig({
         },
         {
           text: "冰雪一拼",
-          link: "/snow1/",
+          link: "/snow1/index",
           items: [
             { text: "拼写规则", link: "/snow1/spelling" },
             { text: "顶功编码", link: "/snow1/basic" },
@@ -152,7 +152,7 @@ export default defineConfig({
         },
         {
           text: "冰雪键道",
-          link: "/snow-jiandao/",
+          link: "/snow-jiandao/index",
           items: [
             { text: "顶功编码", link: "/snow-jiandao/basic" },
             { text: "高级功能", link: "/snow-jiandao/advanced" },
@@ -166,7 +166,7 @@ export default defineConfig({
         },
         {
           text: "冰雪飞花",
-          link: "/snow-feihua/",
+          link: "/snow-feihua/index",
           items: [
             { text: "拼写规则", link: "/snow-feihua/spelling" },
             { text: "前缀编码", link: "/snow-feihua/basic" },
@@ -174,7 +174,7 @@ export default defineConfig({
         },
         {
           text: "冰雪清韵",
-          link: "/snow-qingyun/",
+          link: "/snow-qingyun/index",
           items: [
             { text: "拼写规则", link: "/snow-qingyun/spelling" },
             { text: "前缀编码", link: "/snow-qingyun/basic" },
