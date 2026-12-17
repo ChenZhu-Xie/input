@@ -2,9 +2,11 @@
 
 [冰雪兰道](/snow-landao/index)的 AUBB 式拓展：🪽 与[冰雪鹤拼](/snow-hepin/index)共用布局、常用 399 音节无重的[兰道](/snow-landao/index)。
 
-可以把它理解为[声笔小鹤](https://github.com/sbsrf/sbsrf)的加强版：使用 21×26 键域，将平翘舌分开，在[常用 399 音节](https://github.com/more-14-different/shuangpin-layout-benchmark#common399)内实现两码无重、没有飞键，再以键道形辅区分同音字词，保留简词、词长选择与连接等功能。
+可以把它理解为[声笔小鹤](https://github.com/sbsrf/sbsrf)的加强版：使用 21×26 键域，将平翘舌分开，在[常用 399 音节](https://github.com/more-14-different/shuangpin-layout-benchmark#common399)内实现两码无重、没有飞键，再以键道形辅区分同音字词。
 
-本方案基于冰雪一二三四五字以上[带调含频词库](https://github.com/ChenZhu-Xie/rime-snow-pinyin/blob/main/snow_pinyin.base.dict.yaml)，在尽可能优先满足「标准编码 ∧ 零选重」的前提下，以「高速度 ～ 短码长 × (强人体工学|高运指速度)」为主要性能目标，固定形辅「折横撇竖点」为 `aeuio`，联合优化 21×26 无调双拼的声韵分布与词组取辅顺序。在常用音节无重、无飞键及[「记忆」](https://github.com/more-14-different/shuangpin-layout-benchmark#指标速读与口径)约束内，使用[冰雪词库](https://github.com/ChenZhu-Xie/rime-snow-pinyin/blob/main/README.md#关于词库的说明)下的 [CKT 6.1 v7](https://github.com/more-14-different/shuangpin-layout-benchmark/blob/main/research/notes/2026-12-08-ckt61-pair-merge-r11.md) 比较速度与成本扰动下的稳健性；当前布局及取舍见[21×26 无调研究总结](https://github.com/more-14-different/shuangpin-layout-benchmark/blob/main/research/notes/2026-12-08-untoned-2126-ckt61-v7-mining-summary.md)。
+本方案基于冰雪一二三四五字以上[带调含频词库](https://github.com/ChenZhu-Xie/rime-snow-pinyin/blob/main/snow_pinyin.base.dict.yaml)，在尽可能优先满足「标准编码 ∧ 零选重」的前提下，以「高速度 ～ 短码长 × (强人体工学|高运指速度)」为主要性能目标，固定形辅「折横撇竖点」为 `aeuio`，联合优化 21×26 无调双拼的声韵分布与词组取辅顺序。
+
+在 399 常用音节无重、无飞键及[「记忆」](https://github.com/more-14-different/shuangpin-layout-benchmark#指标速读与口径)约束内，基于[冰雪词库](https://github.com/ChenZhu-Xie/rime-snow-pinyin/blob/main/README.md#关于词库的说明)以 [CKT 6.1 v7](https://github.com/more-14-different/shuangpin-layout-benchmark/blob/main/research/notes/2026-12-08-ckt61-pair-merge-r11.md) 为主要目标退火所得；当前布局及取舍见 [21×26 无调研究总结](https://github.com/more-14-different/shuangpin-layout-benchmark/blob/main/research/notes/2026-12-08-untoned-2126-ckt61-v7-mining-summary.md)。
 
 ![冰雪鹤道键位图](/keymaps/snow_hedao.svg)
 
