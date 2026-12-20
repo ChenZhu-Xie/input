@@ -17,7 +17,9 @@ import Input from '../components/Input.vue'
 
 > 充满希望的跋涉比到达目的地更能给人乐趣。
 >
-> `wmxwod_bseebk_dzdsmdd_grnrgwrnleql.`
+> `wmxwao_;bsee_bv_dzds_mdd_gr_nr_gwrn_leql_.`
+
+下划线 `_` 表示按一次空格。输入 `wmxw` 后，补「满」和「望」的形辅 `ao`，可区分「充满希望」和「我们希望」。分号键 `;` 输入「的」。
 
 <ClientOnly>
   <Input />

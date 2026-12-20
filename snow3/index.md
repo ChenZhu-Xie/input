@@ -31,7 +31,9 @@ import Input from '../components/Input.vue'
 
 > 充满希望的跋涉比到达目的地更能给人乐趣。
 >
-> `wmxwod_bseebk_dzdsmdd_grnrgwrnleql.`
+> `wYmxwui_;bseeva_bk_dzds_mdd_gr_nv_gwrn_leql_.`
+
+下划线 `_` 表示按一次空格。在首个声母 `w` 后用大写 `Y` 补「充」的韵母，再输入 `mxw`，最后用 `ui` 补「满」的三声和「希」的一声，避开「我们希望」和「王莽新朝」。分号键 `;` 输入「的」。
 
 <ClientOnly>
   <Input />
