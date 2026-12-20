@@ -78,5 +78,5 @@
 <path d="M 952.9473684210527 632 V 731" stroke="#ccd9df"/>
 <path d="M 1000 632 V 731" stroke="#ccd9df"/>
 <text x="40" y="757" font-size="14" fill="#5a6e77" font-weight="normal">词＝完整高亮候选；首／末／余＝首字／末字／除首字外的部分；G 对单字生成「字个」，O 仅用于二字词。</text>
-<text x="40" y="777" font-size="14" fill="#5a6e77" font-weight="normal">候选须少于四字；顶功中四个连续小写码后的大写键继续编码。</text>
+<text x="40" y="777" font-size="14" fill="#5a6e77" font-weight="normal">候选不足四字时补辅后仍可用略码。四声母后的大写声母优先续写长词。</text>
 </g></g></svg>

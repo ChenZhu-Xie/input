@@ -66,7 +66,9 @@ features:
 
 ### 番外方案与完整安装包
 
-六套番外方案为冰雪兰拼、冰雪兰道、冰雪鹤拼、冰雪鹤道、冰雪莲道和冰雪鹮道。从[番外方案发布页面](https://github.com/ChenZhu-Xie/rime-snow-pinyin/releases/latest)选择所需安装方式：
+六套番外方案为冰雪兰拼、冰雪兰道、冰雪鹤拼、冰雪鹤道、冰雪莲道和冰雪鹮道，由谢尘竹（[crystal@xczphysics.com](mailto:crystal@xczphysics.com)）贡献。
+
+请按下表从[番外方案发布页面](https://github.com/ChenZhu-Xie/rime-snow-pinyin/releases/latest)选择安装包。
 
 | 使用场景 | 下载文件 | 安装方式 |
 | --- | --- | --- |
