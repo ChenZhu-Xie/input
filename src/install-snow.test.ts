@@ -33,6 +33,15 @@ test("保留十一套网页输入数据和二进制词典，排除桌面浮窗",
   const data = zipSync(files);
   const result = unzipSync(网页包(data, 摘要(data)));
   assert.equal(方案.length, 11);
+  const names = Object.keys(result);
+  for (const dir of ["build/", "lua/", "lua/snow/"]) {
+    assert.ok(names.includes(dir));
+    assert.equal(
+      names.find((name) => name.startsWith(dir)),
+      dir,
+    );
+  }
+  assert.ok(!names.includes("lua/snow/bin/"));
   assert.equal(
     new TextDecoder().decode(result["snow_sanpin.fixed.txt"]),
     "zaa\t自定义\nzao\t再次\n",

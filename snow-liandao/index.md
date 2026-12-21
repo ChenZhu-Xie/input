@@ -6,9 +6,11 @@
 
 本方案基于冰雪一二三四五字以上[带调含频词库](https://github.com/ChenZhu-Xie/rime-snow-pinyin/blob/main/snow_pinyin.base.dict.yaml)，在尽可能优先满足「标准编码 ∧ 零选重」的前提下，以「高速度 ～ 短码长 × (强人体工学|高运指速度)」为主要性能目标，固定[冰雪兰道](/snow-landao/index)的五辅键语义，联合优化声母、韵组内、韵组间组合，及声调分区排列，在[「记忆」](https://github.com/more-14-different/shuangpin-layout-benchmark#指标速读与口径)、声母乱序度与双小指负荷等人体工学参数之间取舍。
 
-[同列研究](https://github.com/more-14-different/shuangpin-layout-benchmark/blob/main/research/notes/2026-12-01-samecol-2121-report.md)以 CKT v5.2 搜索，后续按[冰雪词库](https://github.com/ChenZhu-Xie/rime-snow-pinyin/blob/main/README.md#关于词库的说明)下的 [CKT 6.1 v7](https://github.com/more-14-different/shuangpin-layout-benchmark/blob/main/research/notes/2026-12-08-ckt61-pair-merge-r11.md) 复评布局和词组取辅顺序；源头活水见 [shuangpin-layout-benchmark 仓库](https://github.com/more-14-different/shuangpin-layout-benchmark#production-layouts)。
+[同列同韵研究](https://github.com/more-14-different/shuangpin-layout-benchmark/blob/main/research/notes/2026-12-01-samecol-2121-report.md)以 CKT v5.2 搜索，后续按[冰雪词库](https://github.com/ChenZhu-Xie/rime-snow-pinyin/blob/main/README.md#关于词库的说明)下的 [CKT 6.1 v7](https://github.com/more-14-different/shuangpin-layout-benchmark/blob/main/research/notes/2026-12-08-ckt61-pair-merge-r11.md) 复评布局和词组取辅顺序；源头活水见 [shuangpin-layout-benchmark 仓库](https://github.com/more-14-different/shuangpin-layout-benchmark#production-layouts)。
 
 ![冰雪莲道键位图](/keymaps/snow_liandao.svg)
+
+<!--@include: ../components/网页体验.md-->
 
 ## 学习顺序
 

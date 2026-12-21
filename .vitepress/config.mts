@@ -225,7 +225,7 @@ export default defineConfig({
     };
   },
   postRender(context) {
-    const styleRegex = /<css-render-style>((.|\s)+)<\/css-render-style>/;
+    const styleRegex = /<css-render-style>([\s\S]*?)<\/css-render-style>/;
     const vitepressPathRegex = /<vitepress-path>(.+)<\/vitepress-path>/;
     const style = styleRegex.exec(context.content)?.[1];
     const vitepressPath = vitepressPathRegex.exec(context.content)?.[1];

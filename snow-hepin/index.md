@@ -10,6 +10,8 @@
 
 ![冰雪鹤拼键位图](/keymaps/snow_hepin.svg)
 
+<!--@include: ../components/网页体验.md-->
+
 ## 学习顺序
 
 1. 阅读[拼写规则](./spelling)，记住本方案的声韵、声调和辅码键位。

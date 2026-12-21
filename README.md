@@ -61,7 +61,7 @@ bun run start
 
 网页体验默认使用提供十一套方案的 [fork v0.3.14 预览包](https://github.com/ChenZhu-Xie/rime-snow-pinyin/releases/tag/v0.3.14)。安装时仅对这份已知摘要的旧包同步方案仓库 `bd21668` 生成的冰雪三拼固顶表（`zaa`「在建」、`zao`「资料」），并核验整表摘要。其余编译数据和 Lua 仍为该发布版本，其他摘要的自选包保留自身固顶表。安装脚本先校验原始 ZIP 的 SHA-256，检查十一套方案的菜单、编译配置和固顶表，再剔除桌面浮窗程序和动态库。下载或校验失败时保留已有体验包。
 
-如需验证新版或上游发布包，将环境变量 `SNOW_BUILD_SOURCE` 设为预览包的 HTTPS 地址或本地文件路径，同时将 `SNOW_BUILD_SHA256` 设为该原始包经核实的 64 位十六进制摘要，再执行 `bun run install-snow`。请使用含 `build/default.yaml` 的 `snow-pinyin-build.zip`，普通安装包不含网页所需的编译数据。
+如需验证新版或上游发布包，将环境变量 `SNOW_BUILD_SOURCE` 设为预览包的 HTTPS 地址或本地文件路径，同时将 `SNOW_BUILD_SHA256` 设为该原始包经核实的 64 位十六进制摘要，再执行 `bun run install-snow`。请使用含 `build/default.yaml` 的 `snow-pinyin-build.zip`，普通安装包不含网页所需的编译数据。安装本地重编包后用 `bun run start` 或 `bun run build-only` 复用该包。执行 `bun run build` 会重新安装资源，需保留这两个环境变量以免切回默认版本。
 
 ### 常用命令
 

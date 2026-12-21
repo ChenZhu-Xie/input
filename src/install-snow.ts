@@ -84,7 +84,14 @@ export function 网页包(data: Uint8Array, sha256: string) {
       throw new Error("冰雪三拼固顶表与预期不符");
     files[file] = strToU8(table);
   }
-  return zipSync(files, { level: 6 });
+  // 网页端按 ZIP 顺序写入虚拟文件系统。部分打包工具只写文件，需先补齐父目录。
+  const dirs: Record<string, Uint8Array> = {};
+  for (const name of Object.keys(files)) {
+    for (let i = name.indexOf("/"); i >= 0; i = name.indexOf("/", i + 1)) {
+      dirs[name.slice(0, i + 1)] ??= new Uint8Array();
+    }
+  }
+  return zipSync({ ...dirs, ...files }, { level: 6 });
 }
 
 export async function 安装(source: string, sha256: string, target: string) {
