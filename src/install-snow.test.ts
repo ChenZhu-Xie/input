@@ -23,7 +23,7 @@ function 样本() {
   };
   for (const id of 方案) {
     files[`build/${id}.schema.yaml`] = strToU8(id);
-    files[`${id}.fixed.txt`] = strToU8("zaa\t在建");
+    files[`${id}.fixed.txt`] = strToU8("zaa\t自定义\nzao\t再次\n");
   }
   return files;
 }
@@ -33,6 +33,10 @@ test("保留十一套网页输入数据和二进制词典，排除桌面浮窗",
   const data = zipSync(files);
   const result = unzipSync(网页包(data, 摘要(data)));
   assert.equal(方案.length, 11);
+  assert.equal(
+    new TextDecoder().decode(result["snow_sanpin.fixed.txt"]),
+    "zaa\t自定义\nzao\t再次\n",
+  );
   for (const [name, value] of Object.entries(files)) {
     if (name.startsWith("lua/snow/bin/")) assert.equal(result[name], undefined);
     else assert.deepEqual(result[name], value);
