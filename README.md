@@ -59,6 +59,10 @@ bun run start
 
 打开终端提示的地址，默认是 `http://localhost:2024`。其中，`install-rime` 安装网页输入所需的 Fcitx5/Rime WebAssembly 包，`install-snow` 将编译后的方案包下载到 `public/`。资源准备好后，日常开发只需执行 `bun run start`。
 
+网页体验默认使用提供十一套方案的 [fork v0.3.14 预览包](https://github.com/ChenZhu-Xie/rime-snow-pinyin/releases/tag/v0.3.14)。它与当前源码有版本差异，例如冰雪三拼的 `zaa` 在该包中尚未固顶「在建」。安装脚本先校验原始 ZIP 的 SHA-256，检查十一套方案的菜单、编译配置和固顶表，再剔除桌面浮窗程序和动态库。下载或校验失败时保留已有体验包。
+
+如需验证新版或上游发布包，将环境变量 `SNOW_BUILD_SOURCE` 设为预览包的 HTTPS 地址或本地文件路径，同时将 `SNOW_BUILD_SHA256` 设为该原始包经核实的 64 位十六进制摘要，再执行 `bun run install-snow`。请使用含 `build/default.yaml` 的 `snow-pinyin-build.zip`，普通安装包不含网页所需的编译数据。
+
 ### 常用命令
 
 | 命令 | 用途 |
