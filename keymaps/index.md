@@ -8,9 +8,9 @@
 
 <figure><a href="/keymaps/snow_sipin.svg" target="_blank" rel="noopener"><img src="/keymaps/snow_sipin.svg" alt="冰雪四拼键位图" loading="lazy"></a><figcaption><a href="/snow4/index.html">冰雪四拼</a></figcaption></figure>
 
-<figure><a href="/keymaps/snow_liandao.svg" target="_blank" rel="noopener"><img src="/keymaps/snow_liandao.svg" alt="冰雪莲道键位图" loading="lazy"></a><figcaption><a href="/snow-liandao/index.html">冰雪莲道</a></figcaption></figure>
+<figure><a href="/keymaps/snow_liandao.svg" target="_blank" rel="noopener"><img src="/keymaps/snow_liandao.svg" alt="冰雪莲道键位图" loading="lazy"></a><figcaption><a href="/snow-liandao/index.html">冰雪莲道</a> · <a href="/keymaps/snow_liandao.dark.svg" target="_blank" rel="noopener" aria-label="冰雪莲道深色键位图">深色图</a></figcaption></figure>
 
-<figure><a href="/keymaps/snow_huandao.svg" target="_blank" rel="noopener"><img src="/keymaps/snow_huandao.svg" alt="冰雪鹮道键位图" loading="lazy"></a><figcaption><a href="/snow-huandao/index.html">冰雪鹮道</a></figcaption></figure>
+<figure><a href="/keymaps/snow_huandao.svg" target="_blank" rel="noopener"><img src="/keymaps/snow_huandao.svg" alt="冰雪鹮道键位图" loading="lazy"></a><figcaption><a href="/snow-huandao/index.html">冰雪鹮道</a> · <a href="/keymaps/snow_huandao.dark.svg" target="_blank" rel="noopener" aria-label="冰雪鹮道深色键位图">深色图</a></figcaption></figure>
 
 <figure><a href="/keymaps/snow_jiandao.svg" target="_blank" rel="noopener"><img src="/keymaps/snow_jiandao.svg" alt="冰雪键道键位图" loading="lazy"></a><figcaption><a href="/snow-jiandao/index.html">冰雪键道</a></figcaption></figure>
 
