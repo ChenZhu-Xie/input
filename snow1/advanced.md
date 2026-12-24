@@ -59,7 +59,9 @@ const 输入注解二 = "yipin:sgi{Release+s}{Release+g}{Release+i}{Control+q}";
 
 <!--@include: ../components/shortcuts.md#help-->
 
-<!--@include: ../components/shortcuts.md#editing-->本方案的退格按音节删除；选词和翻页的功能并击见上文，方括号先处理单字追加、重复及以词定字，未接管时用于翻页。
+<!--@include: ../components/shortcuts.md#editing-->
+
+本方案的退格按音节删除，选词和翻页的功能并击见上文。方括号优先处理单字追加、重复及以词定字，未接管时用于翻页。如需优先用方括号翻页，请参阅[沿用原有快捷键](/#沿用原有快捷键)。
 
 | 操作 | 按键 |
 | --- | --- |

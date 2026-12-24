@@ -28,7 +28,7 @@
 
 ## 桌面键位图
 
-键位图和快捷键浮窗共用可选桌面工具。主包、番外包、完整版和网页预览均不含该程序。登录 GitHub，在与方案版本对应的[发布工作流](https://github.com/ChenZhu-Xie/rime-snow-pinyin/actions/workflows/release.yml)成功记录中下载 `snow-pinyin-desktop` 构件。解开外层压缩包，再将其中的 `snow-pinyin-desktop.zip` 解压到 Rime 用户目录并重新部署。只安装来自可信构建的程序。
+键位图和快捷键浮窗共用可选桌面工具。主包、番外包、完整版和网页预览均不含该程序。登录 GitHub，在与方案版本对应的[发布工作流](https://github.com/rimeinn/rime-snow-pinyin/actions/workflows/release.yml)成功记录中下载 `snow-pinyin-desktop` 构件。解开外层压缩包，再将其中的 `snow-pinyin-desktop.zip` 解压到 Rime 用户目录并重新部署。只安装来自可信构建的程序。
 
 在空输入、中文模式下，五套 21×21 方案（键道、三拼、兰道、兰拼、莲道）用 `v`，冰雪四拼、冰雪鹤道、冰雪鹤拼和冰雪鹮道用 `e`，可打开或关闭对应浮窗。全部十一套方案均可按 `Ctrl+F` 查看快捷键表，查看时不必清空编码。
 

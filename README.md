@@ -2,7 +2,7 @@
 
 冰雪拼音是一系列中文输入方案，探索带调拼音、字形辅助、顶功和前缀码等输入方式，让输入更精准、流畅，并适应个人的用词习惯。
 
-本仓库维护冰雪拼音的文档网站，包含方案教程、网页输入体验、编码示例、字根练习和评测资料，使用 VitePress、Vue 3 和 TypeScript 构建。输入方案的配置、词库及 Lua 实现由 [rime-snow-pinyin](https://github.com/ChenZhu-Xie/rime-snow-pinyin) 仓库维护。
+本仓库维护冰雪拼音的文档网站，包含方案教程、网页输入体验、编码示例、字根练习和评测资料，使用 VitePress、Vue 3 和 TypeScript 构建。输入方案的配置、词库及 Lua 实现由 [rime-snow-pinyin](https://github.com/rimeinn/rime-snow-pinyin) 仓库维护。
 
 ## 阅读与体验
 
@@ -44,7 +44,7 @@
 
 ### 安装输入方案
 
-先安装适用于自己平台的 Rime 前端，再按照[首页的安装说明](https://input.tansongchen.com/#下载安装)，从[方案发布页](https://github.com/ChenZhu-Xie/rime-snow-pinyin/releases)下载方案文件并部署。各方案的发布与支持情况以安装说明及对应版本为准。
+先安装适用于自己平台的 Rime 前端，再按照[首页的安装说明](https://input.tansongchen.com/#下载安装)，从[方案发布页](https://github.com/rimeinn/rime-snow-pinyin/releases)下载方案文件并部署。各方案的发布与支持情况以安装说明及对应版本为准。
 
 ## 本地开发
 

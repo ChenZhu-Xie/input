@@ -62,13 +62,13 @@ features:
 - iOS：[元书输入法](https://apps.apple.com/us/app/%E5%85%83%E4%B9%A6%E8%BE%93%E5%85%A5%E6%B3%95/id6744464701?l=zh-Hans-CN)
 - HarmonyOS：[超越输入法](https://appgallery.huawei.com/app/detail?id=app.flytype.hmos.bim&channelId=SHARE)
 
-从[冰雪拼音发布页面](https://github.com/ChenZhu-Xie/rime-snow-pinyin/releases/latest)下载 `snow-pinyin.zip`，安装原有五套主方案，然后启用所需的方案。手机键盘外观另见[手机皮肤](#手机皮肤)。
+从[冰雪拼音发布页面](https://github.com/rimeinn/rime-snow-pinyin/releases/latest)下载 `snow-pinyin.zip`，安装原有五套主方案，然后启用所需的方案。手机键盘外观另见[手机皮肤](#手机皮肤)。
 
 ### 番外方案与完整安装包
 
 六套番外方案为冰雪兰拼、冰雪兰道、冰雪鹤拼、冰雪鹤道、冰雪莲道和冰雪鹮道，由谢尘竹（[crystal@xczphysics.com](mailto:crystal@xczphysics.com)）贡献。
 
-请按下表从[番外方案发布页面](https://github.com/ChenZhu-Xie/rime-snow-pinyin/releases/latest)选择安装包。
+请按下表从[方案发布页](https://github.com/rimeinn/rime-snow-pinyin/releases/latest)选择安装包。各版本提供的附件不同。如果看不到所需的 ZIP，请先确认该版本是否已包含相应方案或前端支持。
 
 | 使用场景 | 下载文件 | 安装方式 |
 | --- | --- | --- |
@@ -76,9 +76,13 @@ features:
 | 已有同一轮发布的主包，增加番外 | `snow-pinyin-extra.zip` | 解压合并到主包所在的同一个用户文件夹，再启用所需方案并重新部署 |
 | 鸿蒙超越输入法 | `snow-pinyin-chaoyue.zip` | 在超越的方案导入入口导入整个专用包，选择「冰雪拼音」家族并重新部署 |
 
-完整版包含主包、六套番外和公共依赖，无需另装 extra。extra 不能单独安装，须搭配番外发布页面同一轮提供的 `snow-pinyin.zip`；不要假定可以叠加任意旧版上游包。元书分别导入两个 ZIP 不保证自动合并，优先使用完整版。鸿蒙专用包包含全部十一套方案，不采用主包加 extra 的安装方式。
+完整版包含主包、六套番外和公共依赖，无需另装 extra。extra 不能单独安装，须搭配同一版本的 `snow-pinyin.zip`；不要与旧版主包混用。元书分别导入两个 ZIP 不保证自动合并，优先使用完整版。鸿蒙专用包包含全部十一套方案，不采用主包加 extra 的安装方式。
 
 启用番外方案时，在下面的 `schema_list` 中填入对应 `schema_id`，例如冰雪兰拼为 `snow_lanpin`。手机皮肤由各方案共用，无需另装番外皮肤。
+
+### 从旧版升级
+
+使用冰雪键道或冰雪三拼时，请先同步用户资料并备份用户目录。冰雪键道的部分简码已重新分配，冰雪三拼的一、二、三、四、轻声键由 `v i u o a` 调整为 `i v u a o`。两套方案都使用新的个人固顶库，旧码可能已对应其他字词。迁移前请[逐项核对旧固顶](https://github.com/rimeinn/rime-snow-pinyin/blob/main/docs/upstream-compatibility.md)，不要直接改名替换数据库目录。
 
 ### 沿用原有快捷键
 
@@ -89,7 +93,7 @@ patch:
   __include: snow_upstream_keys:/snow_sanpin
 ```
 
-启用后，`Ctrl+J` 切换缓冲，`Ctrl+U` 切换 Unicode 注解，`Ctrl+F` 向右移动。桌面浮窗按键随之关闭，布局、标点和简码保持当前设置。已有自定义按键表时，先核对绑定冲突。冰雪键道和冰雪三拼的旧手动固顶须另行核对编码，请参阅[快捷键与旧固顶迁移说明](https://github.com/ChenZhu-Xie/rime-snow-pinyin/blob/170c38312e659d19473cd3f8006cb80ce79f2bc9/docs/upstream-compatibility.md)。
+启用后，`Ctrl+J` 切换缓冲，`Ctrl+U` 切换 Unicode 注解，`Ctrl+F` 向右移动。桌面浮窗按键随之关闭，布局、标点和简码保持当前设置。已有自定义按键表时，先核对绑定冲突。冰雪一拼如只想恢复方括号翻页，可在个人补丁的 `patch` 下设置 `key_binder/bracket_paging: true`。
 
 ### 启用方案
 
@@ -123,13 +127,13 @@ patch:
 - **找不到方案**：检查解压位置和 `default.custom.yaml` 中的 `schema_id`，确认部署已完成。一个文件中只保留一个顶层 `patch`。
 - **候选为空或按键异常**：检查方案包是否完整，尤其是 `lua/snow/` 和词库文件；查看前端的部署日志，确认词典与 Lua 组件没有加载错误。
 - **更新后行为没有变化**：重新部署，并检查个人补丁是否仍覆盖了新版配置。备份后可以暂时移开相关 `*.custom.yaml` 来定位问题。
-- **网页示例与本机首选不同**：动态调频会根据个人使用改变排序。先检查编码、模式和候选列表；网页演示不包含您的个人词频。
+- **网页与本机结果不同**：网页体验使用 v0.3.14 预览包，尚未包含下文的方案选项声母筛选和单击 Shift 保护。部分简码也有差异，例如预览包中冰雪键道、冰雪三拼都将「我们」固顶在 `wm`，本版教程对应的固顶码分别为 `wio`、`wou`。确认版本和输入模式后，再检查个人固顶与学习记录。
 
 <!--@include: ./components/shortcuts.md#help-->
 
 ## 手机皮肤
 
-同文输入法（Android）、元书输入法（iOS、Android）与超越输入法（HarmonyOS）提供相同的九组布局。请从[冰雪拼音发布页面](https://github.com/ChenZhu-Xie/rime-snow-pinyin/releases/latest)按所用输入法下载皮肤包；六套番外及鸿蒙主题也可从[番外方案发布页面](https://github.com/ChenZhu-Xie/rime-snow-pinyin/releases/latest)下载：
+同文输入法（Android）、元书输入法（iOS、Android）与超越输入法（HarmonyOS）提供相同的九组布局。请从[冰雪拼音发布页面](https://github.com/rimeinn/rime-snow-pinyin/releases/latest)按所用输入法下载皮肤包；六套番外及鸿蒙主题也可从[番外方案发布页面](https://github.com/rimeinn/rime-snow-pinyin/releases/latest)下载：
 
 | 前端 | 下载文件 | 使用的皮肤文件 |
 | --- | --- | --- |
@@ -209,9 +213,22 @@ patch:
 
 ### 更新皮肤
 
-下载对应输入法的新版皮肤包：同文替换所用的 `.trime.yaml` 文件后重新部署并选择主题；元书重新导入所用的 `.cskin` 并启用。自己修改过的皮肤先另存备份。希望自行生成或修改布局的用户，可参考仓库的[皮肤生成说明](https://github.com/ChenZhu-Xie/rime-snow-pinyin/blob/main/AGENTS.md#皮肤)。
+下载对应输入法的新版皮肤包：同文同时更新所用的 `.trime.yaml` 文件和 `backgrounds/` 中的配套图片，再重新部署并选择主题；元书重新导入所用的 `.cskin` 并启用。自己修改过的皮肤先另存备份。希望自行生成或修改布局的用户，可参考仓库的[皮肤生成说明](https://github.com/rimeinn/rime-snow-pinyin/blob/main/AGENTS.md#皮肤)。
 
 ## 个性化与数据管理
+
+### 筛选方案选项
+
+在中文模式下按 `F4` 打开选单，按空格进入「方案选项」，再输入名称的拼音声母。比如要导出个人固顶，输入 `dcgd`，确认首项是「导出固顶」后按空格。检查结果页上的文件位置或失败原因，按 `Esc` 退出。
+
+| 想找的选项 | 输入 | 确认后的操作 |
+| --- | --- | --- |
+| 导出固顶 | `dcgd` | 写出当前方案的个人固顶文件 |
+| 导入方式 | `drfs`、`bjdr` 或 `fgdr` | 按箭头切换并集或覆盖模式，不会立即导入 |
+| 导入固顶 | `drgd` | 按当前模式导入，请先看候选旁的提示 |
+| 固顶文件位置 | `wbml` 或 `yhml` | 仅配置了外部目录时出现，切换本次会话的读写位置 |
+
+默认并集导入保留其他编码，同码以文件为准。覆盖导入会替换全部个人固顶，建议先导出并另存备份。筛选时优先显示完整匹配的选项。退格删空查询可恢复全部选项。单击已配置为切换中西文的 Shift 时，选单会先关闭，避免把内部编码上屏。
 
 ### 使用补丁文件
 
