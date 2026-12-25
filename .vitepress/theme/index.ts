@@ -40,7 +40,8 @@ const NaiveUIProvider = defineComponent({
       {
         default: () => [
           h(Layout, null, { default: this.$slots.default?.() }),
-          import.meta.env.SSR ? [h(CssRenderStyle), h(VitepressPath)] : null,
+          // postRender 移除样式和路径节点后仍会留下片段边界，客户端保持相同结构。
+          import.meta.env.SSR ? [h(CssRenderStyle), h(VitepressPath)] : [],
         ],
       },
     );

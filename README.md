@@ -16,13 +16,31 @@
 
 | 方案 | 主要特点 | 文档 |
 | --- | --- | --- |
-| 冰雪四拼 | 带调音码，以词为单位，支持顶功输入 | [教程](snow4/index.md) |
-| 冰雪三拼 | 使用声调取代键道辅助码，以词为单位 | [教程](snow3/index.md) |
-| 冰雪二拼 | 带调拼音与字根辅助相结合，提供多种顶功模式 | [教程](snow2/index.md) |
-| 冰雪一拼 | 双手并击输入带调音节，采用顶功规则 | [教程](snow1/index.md) |
-| 冰雪键道 | 基于星空键道，提供自动造词、动态码长与动态调频 | [教程](snow-jiandao/index.md) |
-| 冰雪清韵 | 音码词语与形码单字相结合，采用前缀码 | [教程](snow-qingyun/index.md) |
-| 冰雪飞花 | 以声母和字根编码，提供多种顶功模式 | [教程](snow-feihua/index.md) |
+| 🍀 冰雪四拼 | 带调音码，以词为单位，支持顶功输入 | [教程](snow4/index.md) |
+| 🔱 冰雪三拼 | 使用声调取代键道辅助码，以词为单位 | [教程](snow3/index.md) |
+| ✌️ 冰雪二拼 | 带调拼音与字根辅助相结合，提供多种顶功模式 | [教程](snow2/index.md) |
+| 🤝 冰雪一拼 | 双手并击输入带调音节，采用顶功规则 | [教程](snow1/index.md) |
+| 🎹 冰雪键道 | 基于星空键道，提供自动造词、动态码长与动态调频 | [教程](snow-jiandao/index.md) |
+| 🎐 冰雪清韵 | 音码词语与形码单字相结合，采用前缀码 | [教程](snow-qingyun/index.md) |
+| 🪻 冰雪飞花 | 以声母和字根编码，提供多种顶功模式 | [教程](snow-feihua/index.md) |
+
+#### 番外方案
+
+| 方案 | 主要特点 | 文档 |
+| --- | --- | --- |
+| 🌺 冰雪兰拼 | 使用声调取代兰道辅助码，亦没有飞键 | [教程](snow-lanpin/index.md) |
+| 🌺 冰雪兰道 | 基于冰雪键道，重排双拼 至 没有飞键 | [教程](snow-landao/index.md) |
+| 🎵 冰雪莲道 | 基于兰道声母，韵母带调，亦没有飞键 | [教程](snow-liandao/index.md) |
+| 🪽 冰雪鹤拼 | 2 码无调、3 码带调无重，亦没有飞键 | [教程](snow-hepin/index.md) |
+| 🪽 冰雪鹤道 | 使用形笔取代鹤拼辅助码，亦没有飞键 | [教程](snow-hedao/index.md) |
+| 🎵 冰雪鹮道 | 极低记忆小键域带调双拼，亦没有飞键 | [教程](snow-huandao/index.md) |
+
+> [!NOTE]
+> 🌺 标记兰系，🪽 标记鹤系，🎵 表示声调合入双拼第二码。
+>
+> - 🪽 冰雪鹤拼是[廿六双拼](https://github.com/arsenali/rime-triple-pinyin-lishi26)的顶功版。
+> - 🪽 冰雪鹤道是[声笔小鹤](https://github.com/sbsrf/sbsrf)的加强版。
+> - 🎵 冰雪鹮道是 21×26 尺寸的[冰雪二拼](https://input.tansongchen.com/snow2/)。
 
 ### 安装输入方案
 
@@ -40,6 +58,10 @@ bun run start
 ```
 
 打开终端提示的地址，默认是 `http://localhost:2024`。其中，`install-rime` 安装网页输入所需的 Fcitx5/Rime WebAssembly 包，`install-snow` 将编译后的方案包下载到 `public/`。资源准备好后，日常开发只需执行 `bun run start`。
+
+网页体验默认使用提供十一套方案的 [fork v0.3.14 预览包](https://github.com/ChenZhu-Xie/rime-snow-pinyin/releases/tag/v0.3.14)。本轮附件由方案仓库 `main` 的 [`6f0c530`](https://github.com/ChenZhu-Xie/rime-snow-pinyin/commit/6f0c530b1783f624633b04b1734d9ef1861109cf) 构建，已包含冰雪三拼 `zaa`「在建」和 `zao`「资料」。安装时保留包内固顶表。安装脚本先校验原始 ZIP 的 SHA-256，检查十一套方案的菜单、编译配置和固顶表，再剔除桌面浮窗程序和动态库。下载或校验失败时保留已有体验包。
+
+如需验证新版或上游发布包，将环境变量 `SNOW_BUILD_SOURCE` 设为预览包的 HTTPS 地址或本地文件路径，同时将 `SNOW_BUILD_SHA256` 设为该原始包经核实的 64 位十六进制摘要，再执行 `bun run install-snow`。请使用含 `build/default.yaml` 的 `snow-pinyin-build.zip`，普通安装包不含网页所需的编译数据。安装本地重编包后用 `bun run start` 或 `bun run build-only` 复用该包。执行 `bun run build` 会重新安装资源，需保留这两个环境变量以免切回默认版本。
 
 ### 常用命令
 

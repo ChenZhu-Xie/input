@@ -10,7 +10,7 @@
     "build": "bun run install-rime && bun run install-snow && bun run simulate && vitepress build",
     "preview": "vitepress preview",
     "install-rime": "wget https://github.com/rimeinn/fcitx5-rime.js/releases/download/0.5.0/fcitx5-rime.tgz -O fcitx5-rime.tgz && bun add ./fcitx5-rime.tgz",
-    "install-snow": "mkdir -p public && wget https://github.com/rimeinn/rime-snow-pinyin/releases/download/v0.3.14/snow-pinyin-build.zip -O public/snow-pinyin-build.zip",
+    "install-snow": "bun run src/install-snow.ts",
     "export": "bun run src/export.ts",
     "format": "biome format --write .",
     "format:check": "biome format ."
@@ -21,6 +21,7 @@
     "@biomejs/biome": "2.5.15",
     "@css-render/vue3-ssr": "^0.15.14",
     "@modyfi/vite-plugin-yaml": "^1.1.1",
+    "fflate": "0.8.3",
     "markdown-it-mathjax3": "^4.3.2",
     "vite-plugin-static-copy": "^3.1.2",
     "vitepress": "1.6.4",
